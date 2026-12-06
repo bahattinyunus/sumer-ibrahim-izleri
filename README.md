@@ -144,3 +144,7 @@ Depodaki makaleler, aşağıdaki sorular etrafında tartışmayı derinleştirme
 Bu proje **açık istihbarat ve açık akademik işbirliği** ilkeleriyle çalışır. Çivi yazılı tabletler, yeni etimolojik bulgular veya arkeolojik saha raporları eklemek isterseniz, lütfen [CONTRIBUTING.md](./CONTRIBUTING.md) dosyasındaki adımları izleyerek bir Pull Request gönderin veya tartışma başlatın.
 
 - **Lisans:** Bu depodaki tüm akademik ve sanatsal içerik [CC BY-SA 4.0 (Creative Commons Atıf-BenzerPaylaşım 4.0 Uluslararası)](./LICENSE) lisansı altındadır. Yazılım kodları ve tarama betikleri ise MIT Lisansı altındadır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
