@@ -145,10 +145,12 @@ Bu proje **açık istihbarat ve açık akademik işbirliği** ilkeleriyle çalı
 
 - **Lisans:** Bu depodaki tüm akademik ve sanatsal içerik [CC BY-SA 4.0 (Creative Commons Atıf-BenzerPaylaşım 4.0 Uluslararası)](./LICENSE) lisansı altındadır. Yazılım kodları ve tarama betikleri ise MIT Lisansı altındadır.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
